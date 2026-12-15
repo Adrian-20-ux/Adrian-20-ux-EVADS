@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks-contactos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- menu -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">STARBUCKS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+     </nav>
+     <!-- titulo -->
+      <div>
+        <h1 class="container text-center">CONTÁCTANOS</h1>
+        <p class="text-center">¿Tienes alguna consulta o sugerencia? Completa nuestro formulario y estaremos encantados de atenderte!</p>
+      </div>
+      <!-- formulario e info -->
+       <div class="container py-4">
+        <div class="row">
+            <div class="col-12 col-md-6 mb-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h2 class="text-center">ENVÍANOS UN MENSAJE</h2>
+                        <form id="formulario">
+                            <label for="nombre" class="form-label">
+                                Nombre completo 
+                                <button type="button" class="btn btn-sm btn-outline-success"
+                                data-bs-toggle="popover"
+                                data-bs-trigger="click"
+                                data-bs-placement="right"
+                                title="ayuda"
+                                data-bs-content="Escribe tus nombres y apellidos completos.">?</button>
+                            </label>
+                            <input type="text" id="nombre" class="form-control mb-3" placeholder="Escribe tu nombre" required>
+                            <label for="correo" class="form-label">
+                            Correo Electrónico
+                            <button type="button" class="btn btn-sm btn-outline-success"
+                                data-bs-toggle="popover"
+                                data-bs-trigger="click"
+                                data-bs-placement="right"
+                                title="ayuda"
+                                data-bs-content="Ingresa un correo electrónico válido para poder responderte.">?</button>
+                            </label>
+                            <input type="email" id="correo" class="form-control mb-3" placeholder="ejemplo@correo.com" required>
+                            <label for="motivo" class="form-label">Motivo de consulta</label>
+                            <select id="motivo" class="form-select mb-3" required>
+                                <option value="">Selecciona una opción</option>
+                                <option>Consulta general</option>
+                                <option>Reserva de mesa o evento</option>
+                                <option>Sugerencia</option>
+                                <option>Reclamo</option>
+                            </select>
+                            <label for="mensaje" class="form-label">Mensaje:</label>
+                            <textarea id="mensaje" class="form-control mb-3" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="terminos" required>
+                                <label class="form-check-label" for="terminos">Acepto términos y condiciones</label>
+                            </div>
+                            <button type="submit" class="btn btn-success">Enviar</button>
+                            <button type="reset" class="btn btn-secondary">Limpiar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- info de contacto -->
+             <div class="col-12 col-md-6 mb-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h2 class="text-center mb-4">INFORMACIÓN DE CONTACTO</h2>
+                        <p>Estamos preparados para atenderte en nuestro local y recibir tus pedidos!</p>
+                        <img src="imagenes/atencion.jpeg" class="img-fluid rounded mb-3" alt="atencion">
+                        <p>
+                            <i class="bi bi-telephone-fill float-start me-2"></i>Teléfono: (01)505-5000
+                        </p>
+                        <p>
+                            <i class="bi bi-geo-alt-fill float-start me-2"></i>Dirección: Av Javier Prado Este, Lima, Perú
+                        </p>
+                        <p>
+                            <i class="bi bi-clock-fill float-start me-2"></i>Horario de atención
+                        </p>
+                        <div class="table-responsive">
+                            <table class="table table-bordered text-center">
+                                <thead class="table-success">
+                                    <tr>
+                                        <th>Días</th>
+                                        <th>Horario</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Lunes a Viernes</td>
+                                        <td>6:30 a. m. - 10:30 p. m.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </div>
+       </div>
+       <!-- modal de confirmación -->
+        <div class="modal fade" id="confirmacion" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">¡Mensaje enviado!</h5>
+                        <button type="button" class="btn btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <i class="bi bi-check-circle-fill text-success fs-1"></i>
+                        <p class="mt-3">Gracias por contactarnos. Pronto estaremos comunicándonos contigo</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Aceptar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+       <!-- pie de pagina -->
+            <footer class="bg-success text-white text-center py-3">
+        <p>Starbucks - Todos los derechos reservados</p>
+        <p>
+            <a href="https://www.instagram.com/starbuckspe/?hl=es" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/starbucksperu/?locale=es_LA" target="_blank"><i class="bi bi-facebook"></i></a>
+        </p>
+           </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script>
+        var popovers=document.querySelectorAll('[data-bs-toggle="popover"]');
+        popovers.forEach(function(elemento){
+            new bootstrap.Popover(elemento)
+        });
+        var formulario=document.getElementById('formulario');
+        formulario.addEventListener('submit',function(evento){
+            evento.preventDefault();
+            var ventana=new
+            bootstrap.Modal(document.getElementById('confirmacion'));
+            ventana.show();
+            formulario.reset();
+        });
+    </script>
+</body>
+</html>

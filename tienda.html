@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks - Tienda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+</head>
+<body>
+    <!-- menu -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">STARBUCKS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+     </nav>
+     <!-- presentacion -->
+      <div class="container text-center py-5">
+        <h1>NUESTRA TIENDA</h1>
+        <p>Descubre nuestras bebidas favoritas y disfruta del sabor de Starbucks</p>
+      </div>
+      <!-- tabs -->
+       <div class="container py-3">
+        <ul class="nav nav-tabs" id="pestañas" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#bebidas" type="button">Bebidas</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#favoritos" type="button">Favoritos</button>
+            </li>
+        </ul>
+        <div class="tab-content py-4">
+            <!-- primera pestaña -->
+            <div class="tab-pane fade show active" id="bebidas">
+                <div class="row">
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card h-100 text-center">
+                            <img src="imagenes/caramel.jpg" class="card-img-top img-fluid" alt="caramel">
+                            <div class="card-body">
+                                <h5 class="card-title">Caramel Macchiato</h5>
+                                <p class="card-text">Café espresso con leche y un toque de caramelo.</p>
+                                <button class="btn btn-success" data-bs-toggle="tooltip" title="Dulce y delicioso">Ver detalle</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card h-100 text-center">
+                            <img src="imagenes/chocomocha.jpg" class="card-img-top img-fluid" alt="chocomocha">
+                            <div class="card-body">
+                                <h5 class="card-title">Chocolate Mocha</h5>
+                                <p class="card-text">Café espresso combinado con chocolate y leche.</p>
+                                <button class="btn btn-success" data-bs-toggle="tooltip" title="Una mezcla de café y chocolate">Ver detalle</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card h-100 text-center">
+                            <img src="imagenes/coldbrew.jpg" class="card-img-top img-fluid" alt="coldbrew">
+                            <div class="card-body">
+                                <h5 class="card-title">Cold Brew</h5>
+                                <p class="card-text">Café preparado en frío para disfrutar de su sabor suave.</p>
+                                <button class="btn btn-success" data-bs-toggle="tooltip" title="Refrescante y suave">Ver detalle</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- segunda pestaña -->
+             <div class="tab-pane fade" id="favoritos">
+                <div class="row">
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card h-100 text-center">
+                            <img src="imagenes/frappuccino.jpg" class="card-img-top img-fluid" alt="frappuccino">
+                            <div class="card-body">
+                                <h5 class="card-title">Frappuccino</h5>
+                                <p class="card-text">Una de las bebidas más populares.</p>
+                                <button class="btn btn-success" data-bs-toggle="popover" title="Nuestro favorito" data-bs-content="Una bebida fría ideal para compartir.">Más información</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card h-100 text-center">
+                            <img src="imagenes/cafelate.jpg" class="card-img-top img-fluid" alt="cafelate">
+                            <div class="card-body">
+                                <h5 class="card-title">Café Latte</h5>
+                                <p class="card-text">Una combinación de café y leche.</p>
+                                <button class="btn btn-success" data-bs-toggle="popover" title="Una gran elección" data-bs-content="Disfruta de su sabor suave y equilibrado.">Más información</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-3">
+                        <div class="card h-100 text-center">
+                            <img src="imagenes/capuccino.jpg" class="card-img-top img-fluid" alt="capuccino">
+                            <div class="card-body">
+                                <h5 class="card-title">Cappuccino</h5>
+                                <p class="card-text">Una bebida clasica para cualquier momento.</p>
+                                <button class="btn btn-success" data-bs-toggle="popover" title="Para disfrutar" data-bs-content="Una mezcla de café, leche y espuma.">Más información</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </div>
+       </div>
+       <!-- modal -->
+        <div class="container text-center py-4">
+            <h2>¿QUIERES CONOCER MÁS?</h2>
+            <p>Descubre más sobre nuestros productos y experiencias</p>
+            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#miModal">Ver más información</button>
+        </div>
+        <!-- ventana modal -->
+         <div class="modal fade" id="miModal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Starbucks</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        ¡Gracias por visitar nuestra tienda! Esperamos que disfrutes de tus bebidas favoritas
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+         </div>
+         <!-- pie de pagina -->
+        <footer class="bg-success text-white text-center py-3">
+        <p>Starbucks - Todos los derechos reservados</p>
+        <p>
+            <a href="https://www.instagram.com/starbuckspe/?hl=es" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/starbucksperu/?locale=es_LA" target="_blank"><i class="bi bi-facebook"></i></a>
+        </p>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <!-- activ tooltips y popovers -->
+     <script>
+        var tooltips=document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        tooltips.forEach(function(elemento){new bootstrap.Tooltip(elemento);});
+        var popovers=document.querySelectorAll('[data-bs-toggle="popover"]');
+        popovers.forEach(function(elemento) {
+            new bootstrap.Popover(elemento)
+        });
+     </script>
+</body>
+</html>
